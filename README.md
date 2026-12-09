@@ -7,7 +7,7 @@ Site institucional da Byte & Com Informática, loja de computadores e notebooks 
 - Vitrine de computadores e notebooks com detalhes em modal e contato direto por WhatsApp.
 - Apresentação dos serviços de manutenção, formatação e upgrade.
 - Painel administrativo protegido por login para cadastrar e gerenciar produtos no servidor Node.js.
-- Versão pública de portfólio publicada pelo GitHub Pages.
+- Versão pública de portfólio publicada pelo GitHub Pages a partir de `docs/`.
 
 ## Executar localmente
 
@@ -23,7 +23,7 @@ O painel grava as credenciais e os produtos na pasta `data/`. Essa pasta está i
 
 ## GitHub Pages
 
-O GitHub Pages publica a vitrine estática automaticamente a cada atualização da branch `main`. A página usa os produtos de demonstração em [`products.json`](products.json) quando o servidor Node não está disponível.
+O GitHub Pages publica a vitrine estática da pasta `docs/` da branch `main`. Para recriar os arquivos da vitrine após editar o site, execute `node scripts/build-pages.js` e envie as alterações, incluindo a pasta `docs/`. A página usa os produtos de demonstração em [`products.json`](products.json) quando o servidor Node não está disponível.
 
 O Pages não executa o servidor Node.js. Por isso, o painel administrativo e o cadastro dinâmico ficam disponíveis somente quando o projeto roda em um servidor Node.js. Para atualizar a vitrine estática publicada, atualize `products.json` e envie a alteração ao repositório. Não coloque senhas, credenciais nem dados privados nesse arquivo.
 
