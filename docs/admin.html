@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d45">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="logo-bytecom.svg">
+  <title>Painel da loja | Byte &amp; Com Informática</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <div class="topline"><div class="wrap topline-inner"><span>Byte &amp; Com Informática · Área administrativa</span><a href="https://wa.me/5515996255515" target="_blank" rel="noreferrer">WhatsApp <b>(15) 99625-5515</b> <span aria-hidden="true">↗</span></a></div></div>
+  <header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="index.html" aria-label="Byte & Com Informática, início"><img class="brand-logo" src="logo-bytecom.svg" alt="Byte & Com Informática"></a><a class="back-home" href="index.html">← Voltar ao site</a></div></header>
+  <main>
+    <section class="admin-auth-shell" id="authShell">
+      <div class="auth-card">
+        <div class="auth-brand"><span class="auth-lock">⌑</span><span class="eyebrow dark-eyebrow">ÁREA RESTRITA</span></div>
+        <h1 id="authTitle">Acesso do administrador</h1>
+        <p id="authDescription">Entre para gerenciar os produtos exibidos na vitrine da Byte &amp; Com.</p>
+        <p class="auth-error hidden" id="hostingNotice" role="status"></p>
+        <form id="authForm" class="auth-form">
+          <label id="usernameLabel">Usuário<input id="adminUsername" name="username" autocomplete="username" required placeholder="Seu usuário"></label>
+          <label>Senha<input id="adminPassword" name="password" type="password" autocomplete="current-password" required placeholder="Sua senha"></label>
+          <label id="confirmPasswordLabel" class="hidden">Confirme sua senha<input id="confirmPassword" type="password" autocomplete="new-password" placeholder="Digite a senha novamente"></label>
+          <p class="auth-error" id="authError" role="alert"></p>
+          <button class="button button-navy auth-submit" type="submit" id="authSubmit">Entrar <span>→</span></button>
+        </form>
+        <p class="auth-help" id="authHelp">Acesso exclusivo ao painel de produtos.</p>
+      </div>
+      <aside class="auth-side"><span class="eyebrow"><i></i> BYTE &amp; COM INFORMÁTICA</span><h2>Seu estoque,<br><em>sempre atualizado.</em></h2><p>Gerencie os computadores e notebooks que aparecem na vitrine pública do site.</p><img class="auth-side-mark" src="logo-bytecom.svg" alt="Byte & Com Informática"><span class="auth-side-foot">SOROCABA · SP</span></aside>
+    </section>
+    <section class="admin-section hidden" id="adminPanel"><div class="wrap admin-wrap">
+      <div class="admin-heading"><div><span class="eyebrow dark-eyebrow">ÁREA DA LOJA</span><h1>Gerencie seus <em>produtos.</em></h1><p>Cadastre computadores e notebooks para atualizar a vitrine do site.</p></div><div class="panel-actions"><span class="admin-badge"><i></i> Sessão administrativa</span><button class="logout-button" id="logoutButton" type="button">Sair ↗</button></div></div>
+      <div class="admin-layout"><form class="product-form" id="productForm"><input type="hidden" id="productId"><label>Nome do produto<input id="productName" required maxlength="70" placeholder="Ex.: Notebook Dell Latitude i5"></label><div class="form-row"><label>Categoria<select id="productCategory"><option>Notebook</option><option>Computador</option></select></label><label>Condição<select id="productCondition"><option>Novo</option><option>Usado</option></select></label></div><label>Descrição e especificações<textarea id="productDescription" rows="3" maxlength="180" placeholder="Processador, memória, armazenamento..."></textarea></label><div class="form-row"><label>Preço (opcional)<input id="productPrice" inputmode="decimal" placeholder="Ex.: 1.890,00"></label><label>Foto (opcional)<input id="productImage" type="file" accept="image/*"></label></div><label class="check-label"><input id="productFeatured" type="checkbox" checked> Destacar na vitrine</label><div class="form-actions"><button class="button button-navy" type="submit" id="saveProduct">Adicionar à vitrine <span>→</span></button><button class="text-button hidden" type="button" id="cancelEdit">Cancelar edição</button></div><p class="form-note">Os produtos são salvos no servidor e atualizam a vitrine para os visitantes.</p></form>
+      <div class="admin-list-wrap"><div class="admin-list-heading"><h2>Produtos cadastrados <span id="productCount">0</span></h2><span>Editar ou remover</span></div><div id="adminProductList" class="admin-product-list"></div></div></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-bottom admin-footer"><span>© <span id="year"></span> Byte &amp; Com Informática</span><a href="index.html">Voltar ao site</a></div></footer>
+  <script src="admin.js"></script>
+</body>
+</html>
