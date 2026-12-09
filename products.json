@@ -1,0 +1,32 @@
+[
+  {
+    "id": "portfolio-dell-latitude",
+    "name": "Notebook Dell Latitude Core i5",
+    "category": "Notebook",
+    "condition": "Usado",
+    "description": "Notebook Dell Latitude em ótimo estado. Consulte configuração, valor e disponibilidade com a loja.",
+    "price": "",
+    "featured": true,
+    "demo": true
+  },
+  {
+    "id": "portfolio-notebook-estudos",
+    "name": "Notebook para trabalho e estudos",
+    "category": "Notebook",
+    "condition": "Usado",
+    "description": "Uma opção prática para estudar e trabalhar. Consulte especificações e disponibilidade.",
+    "price": "",
+    "featured": true,
+    "demo": true
+  },
+  {
+    "id": "portfolio-computador",
+    "name": "Computador completo",
+    "category": "Computador",
+    "condition": "Novo",
+    "description": "Computador desktop para sua rotina. Consulte configurações e disponibilidade.",
+    "price": "",
+    "featured": true,
+    "demo": true
+  }
+]

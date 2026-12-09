@@ -1,0 +1,9 @@
+{
+  "name": "bytecom-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional da Byte & Com Informática",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
