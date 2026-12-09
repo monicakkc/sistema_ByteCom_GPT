@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
-const output = path.join(root, '.pages-build');
+const output = path.join(root, 'docs');
 const files = ['index.html', 'styles.css', 'app.js', 'logo-bytecom.svg', 'products.json'];
 
 fs.rmSync(output, { recursive: true, force: true });
